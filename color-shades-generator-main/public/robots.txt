@@ -1,3 +1,4 @@
 # https://www.robotstxt.org/robotstxt.html
+# Modificado para Practica 3.4 - Manuel Guerrero (manuelgr)
 User-agent: *
-Disallow:
+Disallow: /private/
